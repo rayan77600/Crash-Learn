@@ -1,0 +1,221 @@
+{
+  "driver1": {
+    "config": {
+      "seed": 41,
+      "scenarios": [
+        {
+          "circuit": "example",
+          "steps": 1500,
+          "opponent": false,
+          "slot": 0
+        }
+      ],
+      "width": 96,
+      "expert_speed": 3.0,
+      "imitation_lr": 0.0015,
+      "imitation_epochs": 85,
+      "batch": 128,
+      "ppo_lr": 6e-05,
+      "discount": 0.98,
+      "exploration": 0.04,
+      "ppo_rounds": 2,
+      "recovery_samples": 3
+    },
+    "selected_stage": "ppo_2",
+    "imitation_samples": 10466,
+    "evaluation": [
+      {
+        "circuit": "example",
+        "cars": 1,
+        "slot": 0,
+        "steps": 1088,
+        "progress": 1.0009,
+        "lap_seconds": 54.4,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      }
+    ],
+    "repeat_evaluation": [
+      {
+        "circuit": "example",
+        "cars": 1,
+        "slot": 0,
+        "steps": 1088,
+        "progress": 1.00064,
+        "lap_seconds": 54.4,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      }
+    ]
+  },
+  "driver2": {
+    "config": {
+      "seed": 42,
+      "scenarios": [
+        {
+          "circuit": "Oschersleben",
+          "steps": 2100,
+          "opponent": false,
+          "slot": 0
+        },
+        {
+          "circuit": "Montreal",
+          "steps": 2200,
+          "opponent": false,
+          "slot": 0
+        }
+      ],
+      "width": 160,
+      "expert_speed": 4.0,
+      "imitation_lr": 0.001,
+      "imitation_epochs": 75,
+      "batch": 192,
+      "ppo_lr": 8e-05,
+      "discount": 0.99,
+      "exploration": 0.055,
+      "ppo_rounds": 3,
+      "recovery_samples": 1
+    },
+    "selected_stage": "ppo_3",
+    "imitation_samples": 16828,
+    "evaluation": [
+      {
+        "circuit": "Oschersleben",
+        "cars": 1,
+        "slot": 0,
+        "steps": 1370,
+        "progress": 1.0,
+        "lap_seconds": 68.5,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      },
+      {
+        "circuit": "Montreal",
+        "cars": 1,
+        "slot": 0,
+        "steps": 1482,
+        "progress": 1.0,
+        "lap_seconds": 74.1,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      }
+    ],
+    "repeat_evaluation": [
+      {
+        "circuit": "Oschersleben",
+        "cars": 1,
+        "slot": 0,
+        "steps": 1369,
+        "progress": 1.0,
+        "lap_seconds": 68.45,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      },
+      {
+        "circuit": "Montreal",
+        "cars": 1,
+        "slot": 0,
+        "steps": 1483,
+        "progress": 1.0,
+        "lap_seconds": 74.15,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      }
+    ]
+  },
+  "driver3": {
+    "config": {
+      "seed": 43,
+      "scenarios": [
+        {
+          "circuit": "IMS",
+          "steps": 2150,
+          "opponent": true,
+          "slot": 0
+        },
+        {
+          "circuit": "IMS",
+          "steps": 2150,
+          "opponent": true,
+          "slot": 1
+        }
+      ],
+      "width": 128,
+      "expert_speed": 3.6,
+      "imitation_lr": 0.0012,
+      "imitation_epochs": 70,
+      "batch": 160,
+      "ppo_lr": 5e-05,
+      "discount": 0.995,
+      "exploration": 0.045,
+      "ppo_rounds": 3,
+      "recovery_samples": 2
+    },
+    "selected_stage": "ppo_3",
+    "imitation_samples": 26202,
+    "evaluation": [
+      {
+        "circuit": "IMS",
+        "cars": 2,
+        "slot": 0,
+        "steps": 1672,
+        "progress": 1.0,
+        "lap_seconds": 83.6,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      },
+      {
+        "circuit": "IMS",
+        "cars": 2,
+        "slot": 1,
+        "steps": 1649,
+        "progress": 1.0,
+        "lap_seconds": 82.45,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      }
+    ],
+    "repeat_evaluation": [
+      {
+        "circuit": "IMS",
+        "cars": 2,
+        "slot": 0,
+        "steps": 1672,
+        "progress": 1.0,
+        "lap_seconds": 83.6,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      },
+      {
+        "circuit": "IMS",
+        "cars": 2,
+        "slot": 1,
+        "steps": 1650,
+        "progress": 1.0,
+        "lap_seconds": 82.5,
+        "dnf": false,
+        "wall_hit_steps": 0,
+        "vehicle_hit_steps": 0,
+        "rank": 1
+      }
+    ]
+  }
+}

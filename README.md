@@ -27,3 +27,19 @@ docker compose run --rm sim python train_agents.py --output /app/retrained-agent
 ```
 
 See the [simulation instructions](INSTRUCTIONS.md) for recording and replay commands and the [French technical report](RAPPORT_CRASH_AND_LEARN.md) for simulator behavior.
+
+## driver4 — PPO time-trial driver (Milan)
+
+`submission/driver4` is a PPO agent (Stable-Baselines3, actor/critic MLP 256×256, 3 stacked LiDAR frames, weather domain randomisation) trained on Spielberg, Monza, Catalunya and Silverstone for 3M steps with learning rate 1e-4.
+
+- Training pipeline: [`rl/`](rl) (`train.py`, `env.py`, `features.py`, `export.py`, `evaluate.py`)
+- Experiment log (14 runs, reward weights and hyper-parameters): [EXPERIMENTS.md](EXPERIMENTS.md), run data in [`milan_runs/`](milan_runs)
+- What the networks are, their losses, inputs and outputs: [STUDY_NOTE.md](STUDY_NOTE.md)
+- Solo comparison of the four drivers (same races, dry/rain/mixed weather): [compare_drivers.md](compare_drivers.md), regenerate with `python rl/compare_drivers.py submission/driver1 submission/driver2 submission/driver3 submission/driver4`
+- Four-car race on Spielberg: [recordings/milan/grandprix_Spielberg.mp4](recordings/milan/grandprix_Spielberg.mp4)
+
+Train a new run (outside Docker, Python 3.11 with the Dockerfile pins plus `gymnasium` and `stable-baselines3`):
+
+```sh
+python rl/train.py --name X01_test --set env.w_crash=20 algo.learning_rate=1e-4
+```

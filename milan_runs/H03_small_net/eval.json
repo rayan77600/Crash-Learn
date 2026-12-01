@@ -1,0 +1,245 @@
+{
+ "rows": [
+  {
+   "map": "Spielberg",
+   "condition": "dry",
+   "status": "FINISH",
+   "laps_done": 3.999999999999992,
+   "race_time_s": 144.15,
+   "best_lap_s": 35.05,
+   "wall_steps": 6,
+   "mean_speed": 9.483445613314425,
+   "steer_jerk_rad_per_step": 0.038544502189919554,
+   "steps": 2883,
+   "heldout": false
+  },
+  {
+   "map": "Spielberg",
+   "condition": "rain",
+   "status": "DNF",
+   "laps_done": 0.32469845255143204,
+   "race_time_s": null,
+   "best_lap_s": null,
+   "wall_steps": 71,
+   "mean_speed": 6.803921153818854,
+   "steer_jerk_rad_per_step": 0.03642209062572393,
+   "steps": 328,
+   "heldout": false
+  },
+  {
+   "map": "Spielberg",
+   "condition": "mixed",
+   "status": "FINISH",
+   "laps_done": 4.000291336139927,
+   "race_time_s": 144.85,
+   "best_lap_s": 35.65,
+   "wall_steps": 1,
+   "mean_speed": 9.444239494867784,
+   "steer_jerk_rad_per_step": 0.03356950824234504,
+   "steps": 2897,
+   "heldout": false
+  },
+  {
+   "map": "Monza",
+   "condition": "dry",
+   "status": "FINISH",
+   "laps_done": 3.0000614315049905,
+   "race_time_s": 139.3,
+   "best_lap_s": 45.15,
+   "wall_steps": 19,
+   "mean_speed": 9.536252802691116,
+   "steer_jerk_rad_per_step": 0.041444958115842784,
+   "steps": 2786,
+   "heldout": false
+  },
+  {
+   "map": "Monza",
+   "condition": "rain",
+   "status": "FINISH",
+   "laps_done": 3.0001213985672037,
+   "race_time_s": 140.8,
+   "best_lap_s": 46.6,
+   "wall_steps": 0,
+   "mean_speed": 9.474617780687483,
+   "steer_jerk_rad_per_step": 0.033630605785637514,
+   "steps": 2816,
+   "heldout": false
+  },
+  {
+   "map": "Monza",
+   "condition": "mixed",
+   "status": "DNF",
+   "laps_done": 1.0897022148966244,
+   "race_time_s": null,
+   "best_lap_s": 46.6,
+   "wall_steps": 0,
+   "mean_speed": 9.566726418059911,
+   "steer_jerk_rad_per_step": 0.03805328203325583,
+   "steps": 1012,
+   "heldout": false
+  },
+  {
+   "map": "Catalunya",
+   "condition": "dry",
+   "status": "DNF",
+   "laps_done": 2.09577867764215,
+   "race_time_s": null,
+   "best_lap_s": 42.45,
+   "wall_steps": 0,
+   "mean_speed": 9.658905340315574,
+   "steer_jerk_rad_per_step": 0.046634703718201054,
+   "steps": 1790,
+   "heldout": false
+  },
+  {
+   "map": "Catalunya",
+   "condition": "rain",
+   "status": "DNF",
+   "laps_done": 0.467345751348548,
+   "race_time_s": null,
+   "best_lap_s": null,
+   "wall_steps": 271,
+   "mean_speed": 5.374870213548664,
+   "steer_jerk_rad_per_step": 0.03695210955591219,
+   "steps": 726,
+   "heldout": false
+  },
+  {
+   "map": "Catalunya",
+   "condition": "mixed",
+   "status": "DNF",
+   "laps_done": 1.0956648469637484,
+   "race_time_s": null,
+   "best_lap_s": 51.05,
+   "wall_steps": 96,
+   "mean_speed": 8.24374026765851,
+   "steer_jerk_rad_per_step": 0.04046518045271674,
+   "steps": 1101,
+   "heldout": false
+  },
+  {
+   "map": "Silverstone",
+   "condition": "dry",
+   "status": "FINISH",
+   "laps_done": 3.000000000000004,
+   "race_time_s": 144.35,
+   "best_lap_s": 47.15,
+   "wall_steps": 11,
+   "mean_speed": 9.544010932553114,
+   "steer_jerk_rad_per_step": 0.048006201637367026,
+   "steps": 2887,
+   "heldout": false
+  },
+  {
+   "map": "Silverstone",
+   "condition": "rain",
+   "status": "DNF",
+   "laps_done": 0.18072791964704438,
+   "race_time_s": null,
+   "best_lap_s": null,
+   "wall_steps": 72,
+   "mean_speed": 6.016465416530055,
+   "steer_jerk_rad_per_step": 0.09042505097830159,
+   "steps": 279,
+   "heldout": false
+  },
+  {
+   "map": "Silverstone",
+   "condition": "mixed",
+   "status": "FINISH",
+   "laps_done": 3.000188297310702,
+   "race_time_s": 146.85,
+   "best_lap_s": 48.2,
+   "wall_steps": 2,
+   "mean_speed": 9.398839845856845,
+   "steer_jerk_rad_per_step": 0.04591178559112059,
+   "steps": 2937,
+   "heldout": false
+  },
+  {
+   "map": "Oschersleben",
+   "condition": "dry",
+   "status": "FINISH",
+   "laps_done": 3.999999999999997,
+   "race_time_s": 120.8,
+   "best_lap_s": 29.7,
+   "wall_steps": 17,
+   "mean_speed": 8.758735198144208,
+   "steer_jerk_rad_per_step": 0.05435499188384781,
+   "steps": 2416,
+   "heldout": true
+  },
+  {
+   "map": "Oschersleben",
+   "condition": "rain",
+   "status": "DNF",
+   "laps_done": 0.33242521221658955,
+   "race_time_s": null,
+   "best_lap_s": null,
+   "wall_steps": 2,
+   "mean_speed": 8.083294810403626,
+   "steer_jerk_rad_per_step": 0.058078320339899854,
+   "steps": 374,
+   "heldout": true
+  },
+  {
+   "map": "Oschersleben",
+   "condition": "mixed",
+   "status": "DNF",
+   "laps_done": 0.6029917636982559,
+   "race_time_s": null,
+   "best_lap_s": null,
+   "wall_steps": 188,
+   "mean_speed": 4.336962580357567,
+   "steer_jerk_rad_per_step": 0.07740083545477029,
+   "steps": 489,
+   "heldout": true
+  }
+ ],
+ "summary": {
+  "all": {
+   "finish_rate": 0.4666666666666667,
+   "mean_laps": 1.8126223225976261,
+   "mean_race_time_s": 140.15714285714287,
+   "mean_jerk": 0.047992941773657455,
+   "mean_speed": 8.24833519125385
+  },
+  "train_maps": {
+   "finish_rate": 0.5,
+   "mean_laps": 1.9378264885874623,
+   "mean_race_time_s": 143.38333333333335,
+   "mean_jerk": 0.04417166491052865,
+   "mean_speed": 8.545502939991861
+  },
+  "heldout": {
+   "finish_rate": 0.3333333333333333,
+   "mean_laps": 1.3118056586382818,
+   "mean_race_time_s": 120.8,
+   "mean_jerk": 0.06327804922617265,
+   "mean_speed": 7.0596641963018
+  },
+  "dry": {
+   "finish_rate": 0.8,
+   "mean_laps": 2.81915573552843,
+   "mean_race_time_s": 137.15,
+   "mean_jerk": 0.04579707150903565,
+   "mean_speed": 9.396269977403687
+  },
+  "rain": {
+   "finish_rate": 0.2,
+   "mean_laps": 0.8610394671527228,
+   "mean_race_time_s": 140.8,
+   "mean_jerk": 0.05110163545709502,
+   "mean_speed": 7.150633874997737
+  },
+  "mixed": {
+   "finish_rate": 0.4,
+   "mean_laps": 1.7576717651117257,
+   "mean_race_time_s": 145.85,
+   "mean_jerk": 0.047080118354841695,
+   "mean_speed": 8.198101721360123
+  }
+ },
+ "train_minutes": 11.426899015903473,
+ "onnx_parity_err": 2.384185791015625e-07
+}

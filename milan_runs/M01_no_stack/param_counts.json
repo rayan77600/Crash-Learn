@@ -1,0 +1,6 @@
+{
+ "features_extractor": 0,
+ "mlp_extractor": 185856,
+ "action_net": 514,
+ "value_net": 257
+}

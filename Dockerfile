@@ -63,3 +63,24 @@ ENV PYTHONPATH=/app/gym
 # Default headless matplotlib backend — can be overridden at runtime for TkAgg
 ENV MPLBACKEND=Agg
 
+
+
+# ---------------------------------------------------------------------------
+# Stage: train — base + our training stack.  Used by: train, evaluate.
+#
+# Layered ON TOP of base so the pinned torch / onnx / onnxruntime above stay
+# untouched: models exported here are loadable by the tournament runtime.
+# Versions match the ones the 13-run PPO grid was trained with (EXPERIMENTS.md).
+# ---------------------------------------------------------------------------
+FROM base AS train
+
+RUN pip install --no-cache-dir \
+        "gymnasium==1.4.0" \
+        "stable-baselines3==2.9.2"
+
+# Guard: fail the build if the training stack pulled a different torch/onnx/numpy.
+RUN python -c "import torch, onnx, onnxruntime, numpy; \
+assert torch.__version__.startswith('2.13.0'), torch.__version__; \
+assert onnx.__version__ == '1.22.0', onnx.__version__; \
+assert onnxruntime.__version__ == '1.29.0', onnxruntime.__version__; \
+assert numpy.__version__ == '2.4.6', numpy.__version__"

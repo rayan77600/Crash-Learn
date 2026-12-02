@@ -4,8 +4,16 @@
 #   sim          — smoke test / one-off scripts
 #   tensorboard  — TensorBoard on :6006 (point --logdir at your own training logs)
 #
-# Training: create YOUR OWN train.py, then run it through the sim service:
-#   docker compose run --rm sim python train.py
+# Training (stage `train` = base + gymnasium + stable-baselines3, see Dockerfile):
+#   docker compose run --rm train                                   # PPO, 1M steps -> runs/docker_ppo/
+#   docker compose run --rm train python rl/train.py --name H01_lr1e-4 --timesteps 3000000 \
+#       --set algo.learning_rate=1e-4
+#   docker compose run --rm train bash rl/run_experiments.sh        # the full experiment grid
+#
+# Evaluation (official agent_loader, train + held-out tracks, rain/dry weather):
+#   docker compose run --rm evaluate                                # submission/driver4
+#   docker compose run --rm evaluate python rl/evaluate.py runs/<name>/submission
+#   docker compose run --rm sim python verify_submission.py --submission submission/ --grandprix
 #
 # --- sim_recorder + viz_replay ---
 # Record an episode (headless, max speed):
@@ -47,7 +55,35 @@ services:
     working_dir: /app
     ports:
       - "6006:6006"
-    command: tensorboard --logdir /app/logs --host 0.0.0.0 --port 6006
+    # our train.py writes TensorBoard logs to runs/<name>/tb
+    command: tensorboard --logdir /app/runs --host 0.0.0.0 --port 6006
+
+  # --- training (base + gymnasium + stable-baselines3) ---
+  train:
+    build:
+      context: .
+      target: train
+    image: crashlearn-sim:train
+    volumes:
+      - .:/app
+    working_dir: /app
+    environment:
+      MPLBACKEND: Agg
+      PY: python                 # used by rl/run_experiments.sh
+    command: python rl/train.py --name docker_ppo --timesteps 1000000 --n-envs 8
+
+  # --- evaluation of a submission through the official agent_loader ---
+  evaluate:
+    build:
+      context: .
+      target: train
+    image: crashlearn-sim:train
+    volumes:
+      - .:/app
+    working_dir: /app
+    environment:
+      MPLBACKEND: Agg
+    command: python rl/evaluate.py submission/driver4
 
   # --- sim_recorder (headless episode recording) ---
   recorder:

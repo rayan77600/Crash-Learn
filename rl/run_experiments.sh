@@ -2,7 +2,7 @@
 # Runs the experiment grid sequentially (one run at a time = fair wall-clock comparison).
 # Each run: 3M PPO steps, 8 parallel envs, ~7 min on the M-series Mac. Skips runs already done.
 cd "$(dirname "$0")"
-PY=../.venv/bin/python
+PY=${PY:-../.venv/bin/python}   # in Docker: PY=python (set by the train service)
 T=3000000
 run () {  # name, notes, overrides...
   name=$1; notes=$2; shift 2

@@ -1,0 +1,11 @@
+# Keep the build context small: code is bind-mounted at runtime anyway (compose: .:/app).
+.git
+**/__pycache__
+*.pyc
+.venv
+recordings/
+runs/
+logs/
+duel/
+*.npz
+*.mp4
